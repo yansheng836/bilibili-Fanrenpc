@@ -1608,6 +1608,14 @@
         "share_url": "https://www.bilibili.com/bangumi/play/ep3854825"
     },
     {
+        "id": 3854826,
+        "title": "202",
+        "long_title": "慕兰之战26",
+        "type": 0,
+        "type_title": "正片",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep3854826"
+    },
+    {
         "id": 8012711,
         "title": "2026年发布会PV",
         "long_title": "边界之战即将开启！",
@@ -4555,6 +4563,14 @@
         "share_url": "https://www.bilibili.com/bangumi/play/ep4292446"
     },
     {
+        "id": 4292447,
+        "title": "慕兰之战第27集预告",
+        "long_title": "慕兰之战第27集预告",
+        "type": 1,
+        "type_title": "预告",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep4292447"
+    },
+    {
         "id": 215048,
         "title": "独家对话：凡人导演带你看人界篇燃点天花板慕兰之战！",
         "type": 5,
@@ -4970,6 +4986,33 @@
         "type_title": "2020版",
         "share_url": "https://www.bilibili.com/bangumi/play/ep734383",
         "link": "https://www.bilibili.com/bangumi/play/ep734383"
+    },
+    {
+        "id": 8207513,
+        "title": "神秘女修白凝出现",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep8207513",
+        "link": "https://www.bilibili.com/bangumi/play/ep8207513"
+    },
+    {
+        "id": 8207512,
+        "title": "韩立再遇云露与董萱儿",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep8207512",
+        "link": "https://www.bilibili.com/bangumi/play/ep8207512"
+    },
+    {
+        "id": 8207511,
+        "title": "韩立着手炼制阴火雷",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep8207511",
+        "link": "https://www.bilibili.com/bangumi/play/ep8207511"
     },
     {
         "id": 8020480,

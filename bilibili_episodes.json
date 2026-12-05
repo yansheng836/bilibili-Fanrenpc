@@ -1616,6 +1616,14 @@
         "share_url": "https://www.bilibili.com/bangumi/play/ep3854826"
     },
     {
+        "id": 3854827,
+        "title": "203",
+        "long_title": "慕兰之战27",
+        "type": 0,
+        "type_title": "正片",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep3854827"
+    },
+    {
         "id": 8012711,
         "title": "2026年发布会PV",
         "long_title": "边界之战即将开启！",
@@ -4571,6 +4579,14 @@
         "share_url": "https://www.bilibili.com/bangumi/play/ep4292447"
     },
     {
+        "id": 4292448,
+        "title": "慕兰之战第28集预告",
+        "long_title": "慕兰之战第28集预告",
+        "type": 1,
+        "type_title": "预告",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep4292448"
+    },
+    {
         "id": 215048,
         "title": "独家对话：凡人导演带你看人界篇燃点天花板慕兰之战！",
         "type": 5,
@@ -4986,6 +5002,33 @@
         "type_title": "2020版",
         "share_url": "https://www.bilibili.com/bangumi/play/ep734383",
         "link": "https://www.bilibili.com/bangumi/play/ep734383"
+    },
+    {
+        "id": 8468388,
+        "title": "韩立答应参与赌战换得庚精",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep8468388",
+        "link": "https://www.bilibili.com/bangumi/play/ep8468388"
+    },
+    {
+        "id": 8468387,
+        "title": "天南三大修士齐登场",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep8468387",
+        "link": "https://www.bilibili.com/bangumi/play/ep8468387"
+    },
+    {
+        "id": 8468386,
+        "title": "至阳上人劝说白凝参与赌战",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep8468386",
+        "link": "https://www.bilibili.com/bangumi/play/ep8468386"
     },
     {
         "id": 8207513,

@@ -1624,6 +1624,14 @@
         "share_url": "https://www.bilibili.com/bangumi/play/ep3854827"
     },
     {
+        "id": 3854828,
+        "title": "204",
+        "long_title": "慕兰之战28",
+        "type": 0,
+        "type_title": "正片",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep3854828"
+    },
+    {
         "id": 8012711,
         "title": "2026年发布会PV",
         "long_title": "边界之战即将开启！",
@@ -4587,6 +4595,14 @@
         "share_url": "https://www.bilibili.com/bangumi/play/ep4292448"
     },
     {
+        "id": 4292449,
+        "title": "慕兰之战第29集预告",
+        "long_title": "慕兰之战第29集预告",
+        "type": 1,
+        "type_title": "预告",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep4292449"
+    },
+    {
         "id": 215048,
         "title": "独家对话：凡人导演带你看人界篇燃点天花板慕兰之战！",
         "type": 5,
@@ -5002,6 +5018,33 @@
         "type_title": "2020版",
         "share_url": "https://www.bilibili.com/bangumi/play/ep734383",
         "link": "https://www.bilibili.com/bangumi/play/ep734383"
+    },
+    {
+        "id": 8737071,
+        "title": "韩立炼制降灵符",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep8737071",
+        "link": "https://www.bilibili.com/bangumi/play/ep8737071"
+    },
+    {
+        "id": 8737070,
+        "title": "田锺自愿承受魇镇之法",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep8737070",
+        "link": "https://www.bilibili.com/bangumi/play/ep8737070"
+    },
+    {
+        "id": 8737069,
+        "title": "云露试探韩立实力",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep8737069",
+        "link": "https://www.bilibili.com/bangumi/play/ep8737069"
     },
     {
         "id": 8468388,

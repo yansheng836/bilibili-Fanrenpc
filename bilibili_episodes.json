@@ -1640,6 +1640,14 @@
         "share_url": "https://www.bilibili.com/bangumi/play/ep3854829"
     },
     {
+        "id": 3854830,
+        "title": "206",
+        "long_title": "慕兰之战30",
+        "type": 0,
+        "type_title": "正片",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep3854830"
+    },
+    {
         "id": 8012711,
         "title": "2026年发布会PV",
         "long_title": "边界之战即将开启！",
@@ -4619,6 +4627,14 @@
         "share_url": "https://www.bilibili.com/bangumi/play/ep4292450"
     },
     {
+        "id": 4292451,
+        "title": "慕兰之战第31集预告",
+        "long_title": "慕兰之战第31集预告",
+        "type": 1,
+        "type_title": "预告",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep4292451"
+    },
+    {
         "id": 215048,
         "title": "独家对话：凡人导演带你看人界篇燃点天花板慕兰之战！",
         "type": 5,
@@ -5034,6 +5050,33 @@
         "type_title": "2020版",
         "share_url": "https://www.bilibili.com/bangumi/play/ep734383",
         "link": "https://www.bilibili.com/bangumi/play/ep734383"
+    },
+    {
+        "id": 9433013,
+        "title": "韩立反复尝试突破血罗罩",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep9433013",
+        "link": "https://www.bilibili.com/bangumi/play/ep9433013"
+    },
+    {
+        "id": 9433012,
+        "title": "至阳上人对战毕神师",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep9433012",
+        "link": "https://www.bilibili.com/bangumi/play/ep9433012"
+    },
+    {
+        "id": 9433011,
+        "title": "龙晗指挥全局战况",
+        "long_title": "",
+        "type": 3000,
+        "type_title": "修仙之旅",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep9433011",
+        "link": "https://www.bilibili.com/bangumi/play/ep9433011"
     },
     {
         "id": 9016988,

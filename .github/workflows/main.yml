@@ -14,12 +14,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
-    steps:
-    - name: Set Beijing Timezone
-      uses: szenius/set-timezone@v2.0
-      with:
-        timezoneLinux: "Asia/Shanghai"
+    env:
+      # 统一时区，替代已弃用的 szenius/set-timezone（该 action 仍在 Node 20 上）
+      TZ: Asia/Shanghai
 
+    steps:
     # Check out repository under $GITHUB_WORKSPACE, so the job can access it
     - name: Checkout code
       uses: actions/checkout@v6.0.3
